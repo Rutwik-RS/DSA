@@ -33,6 +33,7 @@ Language: Java
 | [0204-count-primes](https://github.com/Rutwik-RS/DSA/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Rutwik-RS/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Rutwik-RS/DSA/tree/master/0268-missing-number) |
+| [0396-rotate-function](https://github.com/Rutwik-RS/DSA/tree/master/0396-rotate-function) |
 | [0455-assign-cookies](https://github.com/Rutwik-RS/DSA/tree/master/0455-assign-cookies) |
 | [0456-132-pattern](https://github.com/Rutwik-RS/DSA/tree/master/0456-132-pattern) |
 | [0486-predict-the-winner](https://github.com/Rutwik-RS/DSA/tree/master/0486-predict-the-winner) |
@@ -127,6 +128,7 @@ Language: Java
 | [0091-decode-ways](https://github.com/Rutwik-RS/DSA/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rutwik-RS/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0279-perfect-squares](https://github.com/Rutwik-RS/DSA/tree/master/0279-perfect-squares) |
+| [0396-rotate-function](https://github.com/Rutwik-RS/DSA/tree/master/0396-rotate-function) |
 | [0486-predict-the-winner](https://github.com/Rutwik-RS/DSA/tree/master/0486-predict-the-winner) |
 | [0576-out-of-boundary-paths](https://github.com/Rutwik-RS/DSA/tree/master/0576-out-of-boundary-paths) |
 | [0877-stone-game](https://github.com/Rutwik-RS/DSA/tree/master/0877-stone-game) |
@@ -204,6 +206,7 @@ Language: Java
 | [0231-power-of-two](https://github.com/Rutwik-RS/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Rutwik-RS/DSA/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Rutwik-RS/DSA/tree/master/0279-perfect-squares) |
+| [0396-rotate-function](https://github.com/Rutwik-RS/DSA/tree/master/0396-rotate-function) |
 | [0486-predict-the-winner](https://github.com/Rutwik-RS/DSA/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rutwik-RS/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/Rutwik-RS/DSA/tree/master/0877-stone-game) |
