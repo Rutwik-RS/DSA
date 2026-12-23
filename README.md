@@ -69,6 +69,7 @@ Language: Java
 | [3731-find-missing-elements](https://github.com/Rutwik-RS/DSA/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rutwik-RS/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Rutwik-RS/DSA/tree/master/3745-maximize-expression-of-three-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Rutwik-RS/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -382,6 +383,7 @@ Language: Java
 | [0204-count-primes](https://github.com/Rutwik-RS/DSA/tree/master/0204-count-primes) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Rutwik-RS/DSA/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Rutwik-RS/DSA/tree/master/3745-maximize-expression-of-three-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Rutwik-RS/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Design
 |  |
 | ------- |
